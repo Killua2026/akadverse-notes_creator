@@ -1,0 +1,23 @@
+#Environments
+.env
+venv/
+env/
+pycache/
+*.pyc
+
+#Operating System Files
+.DS_Store
+Thumbs.db
+
+#Temporary and Generated Files
+#UID-based temp files are cleaned up automatically,
+#but we exclude them just in case.
+*.pdf
+*.pptx
+*.jpg
+*.png
+*.txt
+
+#IDE
+.vscode/
+.idea/
